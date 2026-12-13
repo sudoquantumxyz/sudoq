@@ -16,6 +16,12 @@ python -m unittest discover -s cli_anything/sudoquantum/tests -t . -v
 | failures say why and set the exit code       | an agent could not tell a refusal from a typing mistake        |
 | a missing key stops before anything is run   | the person would not learn what to do                          |
 | the key never goes to another site           | a changed address could steal the key                          |
+| the key does not follow a redirect           | an answer that points elsewhere could steal the key            |
+| foreign answers are still answered in JSON   | a login page or a broken line would end in a traceback         |
+| pairs may come after options                 | `run TOOL --json a=1` would be refused                         |
+| standard input is UTF-8, with or without BOM | accents would arrive broken on Windows                         |
+| a receipt that does not hold sets the code   | `sudoq verify X && publish` would go on with a bad receipt     |
+| text from the site cannot steer the terminal | a tool's description could send control codes                  |
 | offline is said plainly                      | a broken connection would look like a broken tool              |
 | the prompt runs commands until exit          | one mistake would close the prompt                             |
 

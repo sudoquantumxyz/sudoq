@@ -37,7 +37,7 @@ The answer holds `output`, `attribution`, `quota`, and where they apply `executi
 
 ## When it fails
 
-The exit code is 0 when it worked, 1 when the site refused or could not be reached, and 2 when the command was wrong. With `--json` the reason is printed as `{"error": {"code", "message", "resets_at"?}}`.
+The exit code is 0 when it worked, 1 when the site refused, could not be reached or a receipt did not hold, and 2 when the command was wrong. With `--json` the reason is printed as `{"error": {"code", "message", "resets_at"?}}`.
 
 - `missing_api_key`: no key is set. Ask the person.
 - `daily_limit_reached`, `key_limit_reached`, `shared_cap_reached`: stop, and report the time in `resets_at`. Do not retry in a loop.

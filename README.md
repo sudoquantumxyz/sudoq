@@ -41,7 +41,7 @@ export SUDOQUANTUM_API_KEY=…          # macOS and Linux
 $env:SUDOQUANTUM_API_KEY = "…"        # Windows PowerShell
 ```
 
-`search`, `info`, `status` and `verify` work without a key. The key is sent to sudoquantum.xyz and nowhere else.
+`search`, `info`, `status` and `verify` work without a key. The key is sent to sudoquantum.xyz and nowhere else, also when an answer points to another address.
 
 ## Commands
 
@@ -54,7 +54,7 @@ $env:SUDOQUANTUM_API_KEY = "…"        # Windows PowerShell
 | `sudoq usage`                 | today's limits and counts of your key                                                  |
 | `sudoq status`                | what is open right now                                                                 |
 
-Add `--json` to any command and it answers in JSON. Without a command, `sudoq` opens a prompt. It ends with 0 when it worked, 1 when the site refused or could not be reached, and 2 when the command was wrong.
+Add `--json` to any command and it answers in JSON. Without a command, `sudoq` opens a prompt. It ends with 0 when it worked, 1 when the site refused, could not be reached or a receipt did not hold, and 2 when the command was wrong.
 
 If Windows does not let `sudoq` start, `python -m sudoq` does the same.
 
@@ -63,6 +63,10 @@ If Windows does not let `sudoq` start, `python -m sudoq` does the same.
 [SKILL.md](https://github.com/sudoquantumxyz/sudoq/blob/main/skills/cli-anything-sudoquantum/SKILL.md) holds the rules and the commands. Agents that speak MCP can connect to `https://sudoquantum.xyz/mcp` instead and get the same tools.
 
 `sudoq` follows the conventions of [CLI-Anything](https://github.com/HKUDS/CLI-Anything), so it is also installed as `cli-anything-sudoquantum`. It is made by Sudo Quantum and is not part of that project.
+
+## Security
+
+Found a problem? Please write to hello@sudoquantum.xyz instead of opening an issue. [SECURITY.md](https://github.com/sudoquantumxyz/sudoq/blob/main/SECURITY.md) says more.
 
 ## Licence
 
